@@ -36,7 +36,7 @@ WORDS =
         "ru": "категорическое нет, ни в коем случае",
         "example": "Using memorized chunks blindly is a big no in IELTS Speaking.",
     },
-]
+
 
 
 def format_word(item):
