@@ -6,6 +6,7 @@ TOKEN = "9236465942:AAGW4GL3wDmFFGEnRQWawj_LQOVhxBqIBYs"
 bot = telebot.TeleBot(TOKEN)
 
 WORDS = 
+[
     {
         "word": "figure",
         "tj": "шахсияти маъруф, симои шинохта",
@@ -37,7 +38,7 @@ WORDS =
         "example": "Using memorized chunks blindly is a big no in IELTS Speaking.",
     },
 
-
+]
 
 def format_word(item):
     return (
