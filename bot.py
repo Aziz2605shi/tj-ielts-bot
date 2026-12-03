@@ -1,9 +1,9 @@
-import random
 import os
+import random
 import telebot
 from telebot import types
 
-TOKEN ="9236465942:AAGW4GL3wDmFFGEnRQWawj_LQOVhxBqIBYs"
+TOKEN = "9236465942:AAGW4GL3wDmFFGEnRQWawj_LQOVhxBqIBYs"
 
 WORDS = [
     {
@@ -38,6 +38,7 @@ WORDS = [
     },
 ]
 
+
 def format_word(item):
     return (
         f"*{item['word']}*\n"
@@ -45,6 +46,7 @@ def format_word(item):
         f"🇷🇺 RU: {item['ru']}\n"
         f"💬 Example: _{item['example']}_"
     )
+
 
 @bot.message_handler(commands=["start"])
 def send_welcome(message):
@@ -56,9 +58,11 @@ def send_welcome(message):
         reply_markup=markup,
     )
 
+
 @bot.message_handler(commands=["word"])
 def send_word(message):
     item = random.choice(WORDS)
     bot.send_message(message.chat.id, format_word(item), parse_mode="Markdown")
+
 
 bot.infinity_polling(skip_pending=True)
