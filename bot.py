@@ -5,7 +5,7 @@ from telebot import types
 TOKEN = "9236465942:AAGW4GL3wDmFFGEnRQWawj_LQOVhxBqIBYs"
 bot = telebot.TeleBot(TOKEN)
 
-WORDS = [
+WORDS = 
     {
         "word": "figure",
         "tj": "шахсияти маъруф, симои шинохта",
